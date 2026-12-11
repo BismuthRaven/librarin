@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+src/dist/
+*.tsbuildinfo
+
+# Local scratch, logs, and temp files
+.scratch/
+_scratch/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local dev / environment files
+.env
+.env.local
+.env.*.local
+
+# Librarin Premium API server key
+api-key.txt
+
+# Editor & OS clutter
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.swp
+*.swo
+
+# Non-runtime docs, vault, tasks, and local deployment scripts
+.vault/
+_vault/
+deploy/
+tasks/
+/package-lock.json
